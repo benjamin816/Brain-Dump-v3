@@ -1,0 +1,5 @@
+{
+  "name": "Minimal Next.js Vercel Deploy",
+  "description": "A minimal Next.js 14 application using TypeScript, designed for easy deployment on Vercel. It features a single homepage displaying a simple message.",
+  "requestFramePermissions": []
+}
